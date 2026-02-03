@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Posts</title>
+    <!-- Basic styling or link to CSS framework here -->
+</head>
+<body>
+    <div>
+        <h2>Retrieved 5 Random Posts</h2>
+        <a href="/">Go Home</a>
+    </div>
+
+    <div>
+        {% for post in posts %}
+        <div>
+            <div>
+                <h5>{{ post.title }}</h5>
+                <p>{{ post.body }}</p>
+                <small>Post ID: {{ post.id }}</small>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div>
+        <button onclick="location.reload()">Refresh for New Posts</button>
+    </div>
+</body>
+</html>
